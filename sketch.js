@@ -1,3 +1,4 @@
+let bg = true;
 let pace = 10000;
 let k = 1000.0;        // spring stiffness
 let c = -200;        // damping (viscosity)
@@ -6,7 +7,7 @@ let mass = 1.0;
 
 let minLength = 100
 let maxLength = 100
-let numberOfNodes = 5
+let numberOfNodes = 6;
 
 let nodes = []
 let springs = []
@@ -28,7 +29,9 @@ function setup() {
 }
 
 function draw() {
-  background(0);
+  if(bg){
+    background(0);
+  }
 
   for(let s of springs){
     s.display()
