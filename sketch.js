@@ -42,3 +42,7 @@ function draw() {
     }
   }
 }
+
+function toggleBackground(){
+	bg = !bg
+}

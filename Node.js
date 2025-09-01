@@ -20,5 +20,6 @@ class Node {
 }
 
 function createNode(){
-  nodes.push(new Node(createVector(random(width),random(height))))
+	nodes.push(new Node(createVector(random(width),random(height))))
+	springs.push(new Spring(nodes[nodes.length-1],random(nodes),random(minLength,maxLength)))
 }
